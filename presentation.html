@@ -3,171 +3,118 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Презентация услуг — РусАрбитр</title>
-<meta name="description" content="Банкротство физических лиц: что входит в сопровождение, сколько стоит без предоплаты и реальные дела по банкротству физических лиц — на одной странице.">
+<title>РусАрбитр: презентация услуги банкротства физических лиц</title>
+<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="materials.css">
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.hero--one{grid-template-columns:1fr;padding-block:clamp(40px,6vw,96px) clamp(48px,7vw,96px)}
+
+.price-row dd b{font:700 clamp(1.4rem,1rem + 1vw,2rem)/1.1 var(--serif);white-space:nowrap}
+.cta-end{background:var(--red);color:#fff;padding-block:clamp(64px,9vw,130px)}
+.cta-end h2{font-size:var(--head);color:#fff;margin-bottom:20px;max-width:12em}
+.cta-end p{max-width:34em;margin-bottom:28px}
+@media print{.top,.cta-end .btn{display:none}}
+.hero h1{font-size:clamp(2.1rem,.8rem + 4.4vw,4.75rem)}.price-row dd{font-size:1.0625rem}
+</style>
 </head>
 <body>
-
-<div class="doc-bar">
-  <div class="doc-bar__inner">
-    <a href="index.html" class="doc-bar__back">← <span>На сайт</span></a>
-    <div class="doc-bar__actions">
-      <a href="materials.html" class="btn btn--ghost">Все материалы</a>
-      <button class="btn btn--ghost" onclick="window.print()">Сохранить в PDF</button>
-      <a href="https://t.me/rusarbitr" target="_blank" rel="noopener" class="btn btn--primary">Написать в Telegram</a>
-    </div>
+<header class="top">
+  <div class="wrap">
+    <a href="index.html" aria-label="РусАрбитр, на сайт"><img src="img/logo.png" alt="РусАрбитр, центр защиты должников" width="170" height="44"></a>
+    <nav aria-label="Действия"><a href="index.html">На сайт</a><a href="#" onclick="window.print();return false">Сохранить в PDF</a></nav>
+    <a class="btn btn--small" href="https://t.me/rusarbitr" target="_blank" rel="noopener">Написать в Telegram</a>
   </div>
-</div>
+</header>
 
-<div class="container">
-
-  <section class="pitch">
-    <p class="eyebrow eyebrow--center">РусАрбитр · банкротство физических лиц</p>
-    <h1>Закон на вашей стороне. Без предоплаты.</h1>
-    <p class="pitch__lead">Юридическое сопровождение банкротства физических лиц: от бесплатной консультации до завершения дела в суде или МФЦ. Берёмся за дело только тогда, когда видим для этого основания — не даём пустых обещаний.</p>
-    <div class="pitch__meta">
-      <div><b>от 180 000 ₽</b><span>стоимость сопровождения</span></div>
-      <div><b>0 ₽</b><span>предоплата, до подачи в суд</span></div>
-      <div><b>бесплатно</b><span>первичная консультация</span></div>
-      <div><b>10:00–20:00</b><span>на связи без выходных</span></div>
-    </div>
-  </section>
-
-  <section class="doc-section">
-    <h2>Что вы получаете</h2>
-    <p class="doc-section__lead">Три вещи, ради которых обращаются за сопровождением банкротства — и которые сложно получить, действуя в одиночку.</p>
-    <div class="grid-3">
-      <div class="card">
-        <span class="tag">Честность</span>
-        <p class="card__title">Реальная оценка применимости с первой консультации</p>
-        <p>Не обещаем результат по делу ради договора. Вы узнаёте реальные основания для банкротства ещё до начала работы.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Без предоплаты</span>
-        <p class="card__title">Без предоплаты — до подачи документов в суд</p>
-        <p>Не берём деньги вперёд. Оплата вносится до подачи документов в суд, доступна рассрочка до 12 месяцев — от 15 000 ₽ в месяц.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Практика</span>
-        <p class="card__title">Реальные дела по банкротству физических лиц</p>
-        <p>Работаем с делами разных банков и сумм — от 600 тысяч до нескольких миллионов рублей требований по делу. Примеры — ниже.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="doc-section">
-    <h2>Услуги и стоимость</h2>
-    <p class="doc-section__lead">Можно начать с бесплатной консультации, чтобы понять, подходит ли ваша ситуация под банкротство и какая процедура нужна — суд или МФЦ.</p>
-
-    <div class="card">
-      <div class="offer">
-        <div>
-          <span class="offer__name">Бесплатная консультация</span>
-          <span class="offer__desc">Разбор долговой ситуации, честная оценка применимости банкротства, рекомендации по дальнейшим действиям.</span>
-        </div>
-        <span class="offer__price">0 ₽</span>
-      </div>
-      <div class="offer">
-        <div>
-          <span class="offer__name">Внесудебное банкротство через МФЦ</span>
-          <span class="offer__desc">Проверка применимости упрощённой процедуры, подготовка и подача заявления.</span>
-        </div>
-        <span class="offer__price">по запросу</span>
-      </div>
-      <div class="offer">
-        <div>
-          <span class="offer__name">Полное сопровождение банкротства через суд</span>
-          <span class="offer__desc">Анализ ситуации, подготовка документов и заявления, представление интересов на всех заседаниях до завершения процедуры.</span>
-        </div>
-        <span class="offer__price">от 180 000 ₽</span>
-      </div>
-      <div class="offer">
-        <div>
-          <span class="offer__name">Порядок оплаты</span>
-          <span class="offer__desc">Без предоплаты — оплата вносится до подачи документов в суд, доступна рассрочка до 12 месяцев.</span>
-        </div>
-        <span class="offer__price">без предоплаты</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="doc-section">
-    <h2>Реальные дела по банкротству физических лиц</h2>
-    <p class="doc-section__lead">Результат по каждому делу зависит от его конкретных обстоятельств — это не гарантия аналогичного исхода в вашей ситуации.</p>
-    <div class="card">
-      <table class="calc">
-        <tr><td>ПАО «Сбербанк России», г. Москва (21.10.25 — 13.08.26)</td><td>2 603 101 ₽</td></tr>
-        <tr><td>ПАО «Банк ВТБ», АО «ТБанк», г. Москва (23.05.25 — 30.06.26)</td><td>2 153 109 ₽</td></tr>
-        <tr><td>ПАО «Банк ВТБ», г. Москва (29.05.25 — 15.05.26)</td><td>861 797 ₽</td></tr>
-        <tr><td>ПАО «Сбербанк», ООО «Ренессанс Кредит», г. Москва (19.11.25 — 21.07.26)</td><td>743 207 ₽</td></tr>
-        <tr><td>ФНС России, ООО «Ренессанс Кредит», г. Москва (18.09.25 — 25.08.26)</td><td>623 101 ₽</td></tr>
-      </table>
-      <p class="card__note">Больше дел — в Telegram-канале <a href="https://t.me/rusarbitr" target="_blank" rel="noopener">@rusarbitr</a>, раздел #наши_дела.</p>
-    </div>
-  </section>
-
-  <section class="doc-section">
-    <h2>Как проходит работа</h2>
-    <div class="grid-3">
-      <div class="card">
-        <div class="card__head"><span class="card__step">1</span><p class="card__title">Консультация</p></div>
-        <p>Разбираем долги, доходы и имущество, честно оцениваем применимость банкротства.</p>
-      </div>
-      <div class="card">
-        <div class="card__head"><span class="card__step">2</span><p class="card__title">Выбор процедуры</p></div>
-        <p>Определяем, подходит ли внесудебное банкротство через МФЦ или нужна судебная процедура.</p>
-      </div>
-      <div class="card">
-        <div class="card__head"><span class="card__step">3</span><p class="card__title">Документы</p></div>
-        <p>Готовим заявление и полный пакет документов с правовым обоснованием.</p>
-      </div>
-      <div class="card">
-        <div class="card__head"><span class="card__step">4</span><p class="card__title">Ведение дела</p></div>
-        <p>Представляем интересы на всех заседаниях — до вынесения итогового решения.</p>
-      </div>
-      <div class="card">
-        <div class="card__head"><span class="card__step">5</span><p class="card__title">Результат</p></div>
-        <p>Доводим дело до завершения процедуры банкротства.</p>
-      </div>
-      <div class="card">
-        <div class="card__head"><span class="card__step">6</span><p class="card__title">Оплата без предоплаты</p></div>
-        <p>Оплата вносится до подачи документов в суд, доступна рассрочка до 12 месяцев — от 15 000 ₽ в месяц.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="doc-section">
-    <h2>Частые вопросы</h2>
-    <div class="card">
-      <p class="card__title">Сколько будет стоить моё дело?</p>
-      <p>Сопровождение начинается от 180 000 ₽. Точная сумма зависит от количества кредиторов, наличия имущества и объёма работы — назовём после консультации.</p>
-    </div>
-    <div class="card">
-      <p class="card__title">Правда, что нет предоплаты?</p>
-      <p>Да. Мы не берём деньги вперёд — оплата вносится до подачи документов в суд, доступна рассрочка до 12 месяцев. Точный порядок платежей обсуждается на консультации.</p>
-    </div>
-    <div class="card">
-      <p class="card__title">Что если моя ситуация не подходит под банкротство?</p>
-      <p>Скажем об этом честно на бесплатной консультации и объясним, какие есть альтернативы.</p>
-    </div>
-    <div class="card">
-      <p class="card__title">Работаете ли вы за пределами Москвы?</p>
-      <p>Да, консультации и сопровождение — дистанционно по всей России.</p>
-    </div>
-  </section>
-
-  <div class="cta-final">
-    <h2>Обсудим вашу ситуацию</h2>
-    <p>Расскажите о долгах — честно оценим применимость банкротства и предложим порядок действий. Консультация бесплатна и ни к чему не обязывает.</p>
-    <a href="https://t.me/rusarbitr" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Написать в Telegram</a>
+<main>
+<section class="hero wrap">
+  <div class="hero__text">
+    <h1><span><i>Банкротство</i></span><span><i>без предоплаты</i></span></h1>
+    <p class="lead">Юридическое сопровождение от бесплатной консультации до завершения дела в суде или МФЦ. Берёмся за дело, только когда видим для этого основания.</p>
+    <div class="hero__act"><a class="btn" href="https://t.me/rusarbitr" target="_blank" rel="noopener">Написать в Telegram</a><small>От 180 000 ₽ за сопровождение. Консультация бесплатная. На связи 10:00–20:00, без выходных.</small></div>
   </div>
+  <figure><img src="img/moscow-kuindzhi.jpg" width="1000" height="622" alt="Картина: вид на Кремль и Москву-реку вечером" fetchpriority="high"><figcaption>А. Куинджи. Москва. Вид на Кремль из Замоскворечья, 1882</figcaption></figure>
+</section>
 
-</div>
+<section class="sit wrap">
+  <h2 class="rise">Что вы получаете</h2>
+  <dl>
+    <dt class="rise">Честную оценку</dt>
+    <dd class="rise">Результат по делу мы не обещаем. Реальные основания для банкротства вы узнаёте ещё до начала работы.</dd>
+    <dt class="rise">Оплату без предоплаты</dt>
+    <dd class="rise">Деньги вперёд мы не берём. Платите до подачи документов в суд, возможна рассрочка до 12 месяцев, от 15 000 ₽ в месяц.</dd>
+    <dt class="rise">Опыт реальных дел</dt>
+    <dd class="rise">Мы вели дела с требованиями от 600 тысяч до нескольких миллионов рублей, примеры ниже.</dd>
+  </dl>
+</section>
 
+<section class="sit wrap" style="padding-top:0">
+  <h2 class="rise">Услуги и стоимость</h2>
+  <dl class="price-row">
+    <dt class="rise">Бесплатная консультация</dt>
+    <dd class="rise">Разбор долговой ситуации, честная оценка того, подходит ли банкротство, рекомендации по дальнейшим действиям. <b>0 ₽</b></dd>
+    <dt class="rise">Банкротство через МФЦ</dt>
+    <dd class="rise">Проверяем, подходит ли упрощённая процедура, готовим и подаём заявление. <b>по запросу</b></dd>
+    <dt class="rise">Сопровождение через суд</dt>
+    <dd class="rise">Анализ ситуации, документы и заявление, представление ваших интересов на всех заседаниях до конца процедуры. <b>от 180 000 ₽</b></dd>
+    <dt class="rise">Порядок оплаты</dt>
+    <dd class="rise">Без предоплаты, платите до подачи документов в суд. Рассрочка до 12 месяцев. <b>без предоплаты</b></dd>
+  </dl>
+</section>
+
+<section class="cases">
+  <div class="wrap">
+    <h2 class="rise">Реальные дела</h2>
+    <p class="sub rise">Результат по каждому делу зависит от его обстоятельств и не гарантирует такого же исхода в вашей ситуации.</p>
+    <ol>
+      <li class="rise"><span class="sum">2 603 101 ₽</span><span class="meta"><b>ПАО «Сбербанк России»</b>Москва, 21.10.2025 – 13.08.2026</span></li>
+      <li class="rise"><span class="sum">2 153 109 ₽</span><span class="meta"><b>ПАО «Банк ВТБ», АО «ТБанк»</b>Москва, 23.05.2025 – 30.06.2026</span></li>
+      <li class="rise"><span class="sum">861 797 ₽</span><span class="meta"><b>ПАО «Банк ВТБ»</b>Москва, 29.05.2025 – 15.05.2026</span></li>
+      <li class="rise"><span class="sum">743 207 ₽</span><span class="meta"><b>ПАО «Сбербанк», ООО «Ренессанс Кредит»</b>Москва, 19.11.2025 – 21.07.2026</span></li>
+      <li class="rise"><span class="sum">623 101 ₽</span><span class="meta"><b>ФНС России, ООО «Ренессанс Кредит»</b>Москва, 18.09.2025 – 25.08.2026</span></li>
+    </ol>
+    <p class="fine rise">Иллюстрации: А. Куинджи, 1882, и гравюра 1857 года из Библиотеки Конгресса США, общественное достояние. Больше дел в Telegram-канале <a href="https://t.me/rusarbitr" target="_blank" rel="noopener">@rusarbitr</a>, раздел #наши_дела.</p>
+  </div>
+</section>
+
+<figure class="band"><img src="img/moscow-1857-top.jpg" width="1750" height="405" alt="Гравюра 1857 года: панорама Москвы с Кремлём" loading="lazy"></figure>
+
+<section class="steps wrap">
+  <h2 class="rise">Как проходит работа</h2>
+  <div class="steps__grid"><img class="rise" src="img/moscow-1857-tower.jpg" width="740" height="740" alt="Гравюра 1857 года: колокольня Ивана Великого и соборы Кремля" loading="lazy">
+  <ol>
+    <li class="rise"><strong>Сначала консультация.</strong>Разбираем долги, доходы и имущество и честно говорим, подходит ли банкротство.</li>
+    <li class="rise"><strong>Затем выбираем процедуру.</strong>Решаем, хватит ли внесудебной через МФЦ или нужен суд.</li>
+    <li class="rise"><strong>Потом готовим документы.</strong>Заявление и полный пакет бумаг с правовым обоснованием.</li>
+    <li class="rise"><strong>Дальше ведём дело.</strong>Представляем ваши интересы на всех заседаниях до итогового решения.</li>
+    <li class="rise"><strong>В конце доводим до результата.</strong>Сопровождаем, пока процедура банкротства не завершится.</li>
+  </ol></div>
+</section>
+
+<section class="faq wrap">
+  <h2 class="rise">Частые вопросы</h2>
+  <div class="list">
+    <details><summary>Сколько будет стоить моё дело?</summary><p>Сопровождение начинается от 180 000 ₽. Точная сумма зависит от числа кредиторов, наличия имущества и объёма работы. Назовём её после консультации.</p></details>
+    <details><summary>Правда, что нет предоплаты?</summary><p>Да. Деньги вперёд мы не берём, оплата вносится до подачи документов в суд. Доступна рассрочка до 12 месяцев. Порядок платежей обсудим на консультации.</p></details>
+    <details><summary>Что, если моя ситуация не подходит под банкротство?</summary><p>Скажем об этом прямо на бесплатной консультации и объясним, какие есть варианты.</p></details>
+    <details><summary>Вы работаете не только в Москве?</summary><p>Да. Консультируем и сопровождаем дистанционно по всей России.</p></details>
+  </div>
+</section>
+
+<section class="cta-end">
+  <div class="wrap">
+    <h2>Расскажите о ваших долгах</h2>
+    <p>Честно оценим, подходит ли банкротство, и предложим порядок действий. Консультация бесплатная и ни к чему не обязывает.</p>
+    <a class="btn btn--light" href="https://t.me/rusarbitr" target="_blank" rel="noopener">Написать в Telegram</a>
+  </div>
+</section>
+</main>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rise').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>

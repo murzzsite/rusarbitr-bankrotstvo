@@ -163,3 +163,8 @@ form small{font-size:.9375rem;color:var(--soft)}
 .hero figure img{animation:drift 16s ease-in-out infinite alternate}
 @keyframes drift{from{transform:scale(1)}to{transform:scale(1.06)}}
 @media(prefers-reduced-motion:reduce){.rise{opacity:1;transform:none;transition:none}.hero h1 span i{transform:none;animation:none}.hero figure img{animation:none}html{scroll-behavior:auto}}
+.price-row dt{align-self:start}
+.price-row dd b{display:block;margin-top:10px;color:var(--red)}
+.top nav a{white-space:nowrap}
+@media(max-width:860px){.top .wrap{gap:12px}.top nav{display:flex;gap:14px;margin-left:auto}.top nav a{font-size:.9375rem}.top .btn{margin-left:0;padding:0 14px;font-size:.9375rem}.top img{height:36px}}
+.doc h1{font-size:clamp(2rem,1.4rem + 2.4vw,3.25rem)}
