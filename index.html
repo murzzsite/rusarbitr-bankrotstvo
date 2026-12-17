@@ -3,373 +3,176 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>РусАрбитр — Центр защиты должников</title>
-<meta name="description" content="Юридическое сопровождение банкротства физических лиц. Работаем без предоплаты, бесплатная первичная консультация.">
+<title>РусАрбитр: банкротство физических лиц в Москве</title>
+<meta name="description" content="Юридическое сопровождение банкротства физических лиц в Москве и Московской области. Долги от 500 000 ₽ перед банками и МФО. Консультация бесплатная, без предоплаты.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 
-<header class="header" id="header">
-  <div class="container header__inner">
-    <a href="#" class="logo">
-      <img src="img/logo.png" alt="РусАрбитр — Центр защиты должников" class="logo__img">
-    </a>
-    <nav class="nav" id="nav">
-      <a href="#situations">Ваша ситуация</a>
-      <a href="#services">Услуги</a>
+<header class="top">
+  <div class="wrap">
+    <a href="#top" aria-label="РусАрбитр, на первый экран"><img src="img/logo.png" alt="РусАрбитр, центр защиты должников" width="170" height="44"></a>
+    <nav aria-label="Разделы">
+      <a href="#situations">Ситуации</a>
       <a href="#cases">Наши дела</a>
-      <a href="#pricing">Стоимость</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Контакты</a>
+      <a href="#steps">Порядок работы</a>
+      <a href="#price">Стоимость</a>
+      <a href="#faq">Вопросы</a>
     </nav>
-    <div class="header__actions">
-      <a href="https://t.me/rusarbitr" target="_blank" rel="noopener" class="header__phone">@rusarbitr</a>
-      <a href="#contact" class="btn btn--gold"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg><span>Бесплатная консультация</span></a>
-      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
-    </div>
+    <a class="btn btn--small" href="#contact">Консультация</a>
   </div>
 </header>
 
-<section class="hero">
-  <div class="container">
-    <div class="hero__grid">
-      <div>
-        <div class="eyebrow">РусАрбитр · Банкротство физических лиц</div>
-        <h1>Долги растут, а платить по кредитам всё труднее?</h1>
-        <p class="lead">Долги перед банками и МФО, просрочки, звонки коллекторов, исполнительные производства у приставов. Если общая сумма долга от 500 000 ₽ и вы думаете о банкротстве, мы поможем. Разберём вашу ситуацию на бесплатной консультации и объясним, что происходит по закону №127-ФЗ и какие у вас есть варианты.</p>
-        <div class="hero__ctas">
-          <a href="#contact" class="btn btn--gold">Получить бесплатную консультацию</a>
-        </div>
-        <p style="font-size:13.5px;color:var(--ink-soft);max-width:480px;margin-top:-16px;margin-bottom:0">Работаем без предоплаты. Для первого разговора не нужно собирать документы — достаточно рассказать, что происходит.</p>
-
-        <div class="warning-banner">
-          <div class="warning-banner__icon">!</div>
-          <p>Банкротство влечет негативные последствия, в том числе ограничения на получение кредита и повторное банкротство в течение пяти лет. Предварительно обратитесь к своему кредитору и в МФЦ.</p>
-        </div>
-      </div>
-      <div class="hero__card">
-        <div class="hero__case">
-          <div class="tag">Пример из практики · #наши_дела</div>
-          <h3>Дело о банкротстве</h3>
-          <div class="amount">2 603 101 ₽<small>ПАО «Сбербанк России», г. Москва</small></div>
-          <div class="divider"></div>
-          <p>Процедура: 21.10.2025 — 13.08.2026. Требования кредитора включены в реестр в рамках дела о банкротстве.</p>
-          <p style="font-size:12.5px;color:#8a94ab;margin:0">Результат зависит от конкретных обстоятельств дела. Это не гарантия аналогичного исхода в вашей ситуации.</p>
-        </div>
-      </div>
+<main id="top">
+<section class="hero wrap">
+  <div class="hero__text">
+    <h1><span><i>Банкротство</i></span><span><i>физлиц</i></span></h1>
+    <p class="lead">Помогаем людям с долгами от 500 000 ₽ перед банками и МФО. Работаем в Москве и Московской области, консультируем дистанционно по всей России.</p>
+    <div class="hero__act">
+      <a class="btn" href="#contact">Получить консультацию</a>
+      <small>Первая консультация бесплатная. Платим только после того, как вы согласны с условиями.</small>
     </div>
+  </div>
+  <figure>
+    <img src="img/moscow-kuindzhi.jpg" width="1000" height="622" alt="Картина: вид на Кремль и Москву-реку вечером" fetchpriority="high">
+    <figcaption>А. Куинджи. Москва. Вид на Кремль из Замоскворечья, 1882</figcaption>
+  </figure>
+</section>
+
+<div class="note"><div class="wrap"><p>Банкротство влечёт негативные последствия, в том числе ограничения на получение кредита и повторное банкротство в течение пяти лет. Прежде чем обращаться, поговорите со своим кредитором и в МФЦ.</p></div></div>
+
+<section class="sit wrap" id="situations">
+  <h2 class="rise">Пора разбираться с долгами</h2>
+  <dl>
+    <dt class="rise">Кредит гасится новым кредитом</dt>
+    <dd class="rise">Платежи по нескольким кредитам съедают весь доход, а новые займы берутся, чтобы закрыть старые.</dd>
+    <dt class="rise">Звонят коллекторы и банки</dt>
+    <dd class="rise">Давят, грозят судом, иногда заявлением в полицию. Это не лишает вас права на банкротство.</dd>
+    <dt class="rise">Просрочка больше трёх месяцев</dt>
+    <dd class="rise">Если долг больше 500 000 ₽ и не гасится дольше трёх месяцев, по закону №127-ФЗ подать на банкротство нужно.</dd>
+    <dt class="rise">Страшно за квартиру</dt>
+    <dd class="rise">Единственное жильё, личные вещи и материнский капитал защищены законом, но у правила есть исключения. Их разбираем на консультации.</dd>
+    <dt class="rise">Кредиторы пугают</dt>
+    <dd class="rise">Убеждают, что банкротом всё равно не признают. Дела физических лиц по этой процедуре доходят до результата.</dd>
+  </dl>
+  <p class="who rise">Мы помогаем физическим лицам с долгами перед банками и МФО, у которых уже есть просрочки или исполнительные производства. Возраст и пол значения не имеют.</p>
+</section>
+
+<section class="cases" id="cases">
+  <div class="wrap">
+    <h2 class="rise">Дела, которые мы довели до результата</h2>
+    <p class="sub rise">Пять дел клиентов из Москвы за последний год. Суммы это требования кредиторов, включённые в реестр.</p>
+    <ol>
+      <li class="rise"><span class="sum">2 603 101 ₽</span><span class="meta"><b>ПАО «Сбербанк России»</b>Процедура с 21.10.2025 по 13.08.2026</span></li>
+      <li class="rise"><span class="sum">2 153 109 ₽</span><span class="meta"><b>ПАО «Банк ВТБ», АО «ТБанк»</b>Процедура с 23.05.2025 по 30.06.2026</span></li>
+      <li class="rise"><span class="sum">861 797 ₽</span><span class="meta"><b>ПАО «Банк ВТБ»</b>Процедура с 29.05.2025 по 15.05.2026</span></li>
+      <li class="rise"><span class="sum">743 207 ₽</span><span class="meta"><b>ПАО «Сбербанк», ООО «Ренессанс Кредит»</b>Процедура с 19.11.2025 по 21.07.2026</span></li>
+      <li class="rise"><span class="sum">623 101 ₽</span><span class="meta"><b>ФНС России, ООО «Ренессанс Кредит»</b>Процедура с 18.09.2025 по 25.08.2026</span></li>
+    </ol>
+    <p class="fine rise">Результат зависит от обстоятельств каждого дела и не гарантирует такого же исхода в вашей ситуации. Больше разборов в канале <a href="https://t.me/rusarbitr" target="_blank" rel="noopener">@rusarbitr</a>.</p>
   </div>
 </section>
 
-<div class="trust">
-  <div class="container trust__inner">
-    <span><strong>РусАрбитр</strong> — юридическое сопровождение банкротства физлиц</span>
-    <span>Разбор реальных дел и вопросов о банкротстве — в <strong>Telegram-канале rusarbitr</strong></span>
-    <span>Работаем <strong>в Москве и Московской области</strong>, консультации дистанционно по всей России</span>
-  </div>
-</div>
+<figure class="band">
+  <img src="img/moscow-1857-top.jpg" width="1750" height="405" alt="Гравюра 1857 года: панорама Москвы с Кремлём и парадной процессией" loading="lazy">
+  <figcaption>Панорама Москвы, гравюра 1857 года. Библиотека Конгресса США, общественное достояние</figcaption>
+</figure>
 
-<section class="section" id="situations">
-  <div class="container">
-    <div class="section__head">
-      <div class="eyebrow">Знакомая ситуация</div>
-      <h2>Когда кредиты стали занимать больше, чем доход позволяет платить</h2>
-    </div>
-    <div class="situation-grid">
-      <div class="situation reveal">
-        <h3>Один кредит перекрывается другим</h3>
-        <p>Платежи по нескольким кредитам съедают весь доход, а новые займы берутся, чтобы закрыть старые платежи.</p>
-      </div>
-      <div class="situation reveal">
-        <h3>Звонят коллекторы и банки</h3>
-        <p>Давят, угрожают судом, иногда — заявлением в полицию за «мошенничество». По закону это не освобождает вас от права на банкротство.</p>
-      </div>
-      <div class="situation reveal">
-        <h3>Просрочка больше трёх месяцев</h3>
-        <p>Если долг свыше 500 000 ₽ не гасится больше трёх месяцев, по 127-ФЗ это уже не только право, но и обязанность подать на банкротство.</p>
-      </div>
-      <div class="situation reveal">
-        <h3>Страшно за квартиру и имущество</h3>
-        <p>Единственное жильё, личные вещи, материнский капитал и другое защищённое законом имущество не подлежат реализации — но у правила есть нюансы.</p>
-      </div>
-      <div class="situation reveal">
-        <h3>Кредиторы пугают последствиями</h3>
-        <p>Убеждают, что банкротом «всё равно не признают» и платить придётся в любом случае. На практике дела по банкротству физических лиц реально доводятся до результата.</p>
-      </div>
-    </div>
-    <p class="situation-note"><strong>Кому мы помогаем:</strong> физическим лицам с долгами перед банками и МФО, у которых уже есть просрочки или исполнительные производства, при общей сумме долга от 500 000 ₽. Возраст и пол значения не имеют. Начнём с того, что происходит у вас: сумма долга, кредиторы, доход и имущество, и простыми словами скажем, подходит ли вам банкротство.</p>
-    <div class="btn-center"><a href="#contact" class="btn btn--outline">Задать вопрос юристу</a></div>
+<section class="steps wrap" id="steps">
+  <h2 class="rise">Как проходит работа</h2>
+  <div class="steps__grid">
+  <img class="rise" src="img/moscow-1857-tower.jpg" width="760" height="770" alt="Гравюра 1857 года: колокольня Ивана Великого и соборы Кремля" loading="lazy">
+  <ol>
+    <li class="rise"><strong>Сначала вы оставляете номер.</strong>Достаточно телефона. Документы для первого разговора собирать не нужно.</li>
+    <li class="rise"><strong>Затем юрист звонит и задаёт вопросы.</strong>Спрашивает о долгах, доходе и имуществе, объясняет, подходит ли вам банкротство и какая процедура: через суд или через МФЦ.</li>
+    <li class="rise"><strong>После этого называем стоимость.</strong>Обсуждаем объём работы и цену. Предоплаты нет, платите до подачи документов в суд.</li>
+    <li class="rise"><strong>Дальше ведём дело до конца.</strong>Готовим документы и представляем ваши интересы в суде или МФЦ, пока процедура не завершится.</li>
+  </ol>
   </div>
 </section>
 
-<section class="section section--alt">
-  <div class="container">
-    <div class="section__head">
-      <div class="eyebrow">Первый разговор</div>
-      <h2>Что станет понятнее после консультации</h2>
-      <p>На бесплатной первичной консультации обсудим:</p>
+<section class="price" id="price">
+  <div class="wrap grid">
+    <div>
+      <h2 class="rise">От 180 000 ₽</h2>
+      <p class="rise">Сопровождение банкротства целиком. Все расходы уже в цене. Точную сумму называем после разговора: она зависит от размера долга, числа кредиторов и объёма работы.</p>
+      <a class="btn btn--light rise" href="#contact">Узнать цену для моей ситуации</a>
     </div>
-    <ul class="checklist">
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Применимо ли банкротство к вашей сумме долга и обстоятельствам</li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Что делать, если уже есть суд, приставы или звонки коллекторов</li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Какие риски есть для жилья, машины и другого имущества</li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Через суд или через МФЦ — какая процедура подходит вашему случаю</li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Какие документы понадобятся для точной оценки дела</li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Из чего складывается стоимость сопровождения и почему без предоплаты</li>
+    <ul class="rise">
+      <li>Без предоплаты, платите до подачи документов в суд</li>
+      <li>Рассрочка до 12 месяцев, от 15 000 ₽ в месяц</li>
+      <li>Все расходы включены в стоимость</li>
+      <li>Первая консультация бесплатная</li>
     </ul>
-    <p class="checklist-note">Без документов нельзя дать точный ответ по делу — на консультации юрист объяснит, что нужно проверить. Предварительные выводы не выдаются за гарантированный результат.</p>
   </div>
 </section>
 
-<section class="section section--alt" id="services">
-  <div class="container">
-    <div class="section__head">
-      <div class="eyebrow">Направление работы</div>
-      <h2>С какими вопросами обращаются к нам</h2>
-    </div>
-    <div class="srv-grid">
-      <div class="srv reveal">
-        <div class="srv__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-        <h3>Банкротство физических лиц через суд</h3>
-        <p>Полное юридическое сопровождение: анализ ситуации, подготовка заявления и документов, представление интересов на всех заседаниях до завершения процедуры.</p>
-      </div>
-      <div class="srv reveal">
-        <div class="srv__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg></div>
-        <h3>Внесудебное банкротство через МФЦ</h3>
-        <p>Если сумма долга и обстоятельства подходят под упрощённую процедуру — оценим применимость и подготовим обращение.</p>
-      </div>
-      <div class="srv reveal">
-        <div class="srv__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/></svg></div>
-        <h3>Защита от коллекторов и приставов</h3>
-        <p>Проверяем требования и действия взыскателей. При нарушении ваших прав готовим жалобы и обращения в контролирующие органы.</p>
-      </div>
-      <div class="srv reveal">
-        <div class="srv__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1m4 0h1m-6 4h1m4 0h1m-6 4h1m4 0h1"/></svg></div>
-        <h3>Сопровождение по имуществу и сделкам</h3>
-        <p>Разбираем, что происходит с жильём, автомобилем и ранее совершёнными сделками в рамках процедуры банкротства.</p>
-      </div>
-    </div>
+<section class="faq wrap" id="faq">
+  <h2 class="rise">Вопросы, которые задают чаще всего</h2>
+  <div class="list">
+    <details><summary>Банкротство: это право или обязанность?</summary><p>По закону №127-ФЗ любой гражданин вправе подать на банкротство, если не может платить по долгам. Если долг больше 500 000 ₽ и не гасится дольше трёх месяцев, подать заявление нужно.</p></details>
+    <details><summary>Можно ли набрать кредитов и сразу обанкротиться?</summary><p>Нет. Суд смотрит, когда оформлялись кредиты, что вы сообщали банкам и куда ушли деньги. Если долги брали заранее планируя не платить, их могут не списать. Если вы рассчитывали платить, а потом потеряли доход, это не считается недобросовестностью.</p></details>
+    <details><summary>Что будет с единственной квартирой?</summary><p>Нужно знать, есть ли ипотека, другое жильё и какие сделки вы совершали. У защиты единственного жилья есть исключения, поэтому обещать заранее мы не можем. Разберём вашу ситуацию на консультации.</p></details>
+    <details><summary>Мне уже звонят коллекторы. Это законно?</summary><p>Расскажите, как они звонят и что говорят, и покажите документы. Если права нарушены, объясним, что делать. Само обращение к юристу взыскание автоматически не останавливает.</p></details>
+    <details><summary>Правда, что вы работаете без предоплаты?</summary><p>Да. Деньги вперёд мы не берём, оплата вносится до подачи документов в суд. Доступна рассрочка до 12 месяцев. Порядок оплаты обсудим после оценки вашей ситуации.</p></details>
+    <details><summary>Нужно ли заранее собирать документы?</summary><p>Для первого разговора достаточно рассказать, что происходит. Какие документы понадобятся для точного анализа, подскажет юрист.</p></details>
+    <details><summary>Какие последствия у банкротства?</summary><p>Имущество, которое не защищено законом, могут продать. Ранее совершённые сделки могут оспорить. Есть ограничения на управление компаниями и запрет на повторное банкротство в течение пяти лет. Алименты остаются и после завершения процедуры.</p></details>
+    <details><summary>Можно ли обратиться в МФЦ самому?</summary><p>Да, если ваша ситуация подходит под внесудебную процедуру. Рассмотрение заявления в МФЦ бесплатно, платный посредник не обязателен. Проверить, подходит ли вам упрощённая процедура, можно у юриста.</p></details>
   </div>
 </section>
 
-<section class="section" id="process">
-  <div class="container">
-    <div class="section__head">
-      <div class="eyebrow">Как это устроено</div>
-      <h2>Первый шаг — рассказать, что происходит</h2>
-    </div>
-    <div class="steps steps--4">
-      <div class="step reveal"><div class="step__num">01</div><h3>Оставляете номер</h3><p>Указываете телефон, по которому с вами можно связаться.</p></div>
-      <div class="step reveal"><div class="step__num">02</div><h3>Бесплатная консультация</h3><p>Юрист задаёт уточняющие вопросы о долгах, доходах и имуществе, объясняет применимую процедуру.</p></div>
-      <div class="step reveal"><div class="step__num">03</div><h3>Оценка стоимости и без предоплаты</h3><p>Обсуждаем объём работы и стоимость сопровождения — без предоплаты, оплата до подачи документов в суд.</p></div>
-      <div class="step reveal"><div class="step__num">04</div><h3>Ведение дела</h3><p>Готовим документы, представляем интересы в суде или МФЦ до завершения процедуры.</p></div>
-    </div>
-  </div>
-</section>
+<figure class="band">
+  <img src="img/moscow-1857-river.jpg" width="1750" height="345" alt="Гравюра 1857 года: берег Москвы-реки, кремлёвская стена и городская застройка" loading="lazy">
+</figure>
 
-<section class="section section--alt" id="pricing">
-  <div class="container">
-    <div class="section__head" style="margin-inline:auto;text-align:center">
-      <div class="eyebrow">Стоимость</div>
-      <h2>Сопровождение банкротства — от 180 000 ₽</h2>
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <h2 class="rise">Расскажите, что происходит</h2>
+      <p class="lead rise">Оставьте номер. Мы позвоним с 10:00 до 20:00, без выходных, и начнём с вашего вопроса.</p>
+      <dl class="rise">
+        <div><dt>Telegram-канал</dt><dd><a href="https://t.me/rusarbitr" target="_blank" rel="noopener">@rusarbitr</a></dd></div>
+        <div><dt>Часы консультаций</dt><dd>10:00–20:00, без выходных</dd></div>
+        <div><dt>Где работаем</dt><dd>Москва и Московская область, дистанционно по всей России</dd></div>
+      </dl>
     </div>
-    <div class="price-cta reveal">
-      <p>Все расходы включены в стоимость. Доступна рассрочка до 12 месяцев — от 15 000 ₽ в месяц. Работаем <strong>без предоплаты — до подачи документов в суд</strong>. Точная стоимость зависит от суммы долга, количества кредиторов и объёма работы по делу — обсуждается на консультации после оценки вашей ситуации.</p>
-      <a href="#contact" class="btn btn--gold">Уточнить стоимость по моей ситуации</a>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="cases">
-  <div class="container">
-    <div class="section__head">
-      <div class="eyebrow">#наши_дела</div>
-      <h2>Реальные дела по банкротству физических лиц</h2>
-      <p>Из практики за последние месяцы. Результат по каждому делу зависит от его конкретных обстоятельств — это не гарантия аналогичного исхода.</p>
-    </div>
-    <div class="cases-grid">
-      <div class="case-card reveal">
-        <div class="case-card__amount">2 603 101 ₽</div>
-        <p class="case-card__label">сумма требований по делу</p>
-        <div class="case-card__row"><span>Кредитор</span><b>ПАО «Сбербанк России»</b></div>
-        <div class="case-card__row"><span>Регион</span><b>г. Москва</b></div>
-        <div class="case-card__row"><span>Срок процедуры</span><b>21.10.25 — 13.08.26</b></div>
-      </div>
-      <div class="case-card reveal">
-        <div class="case-card__amount">2 153 109 ₽</div>
-        <p class="case-card__label">сумма требований по делу</p>
-        <div class="case-card__row"><span>Кредиторы</span><b>ПАО «Банк ВТБ», АО «ТБанк»</b></div>
-        <div class="case-card__row"><span>Регион</span><b>г. Москва</b></div>
-        <div class="case-card__row"><span>Срок процедуры</span><b>23.05.25 — 30.06.26</b></div>
-      </div>
-      <div class="case-card reveal">
-        <div class="case-card__amount">861 797 ₽</div>
-        <p class="case-card__label">сумма требований по делу</p>
-        <div class="case-card__row"><span>Кредитор</span><b>ПАО «Банк ВТБ»</b></div>
-        <div class="case-card__row"><span>Регион</span><b>г. Москва</b></div>
-        <div class="case-card__row"><span>Срок процедуры</span><b>29.05.25 — 15.05.26</b></div>
-      </div>
-      <div class="case-card reveal">
-        <div class="case-card__amount">743 207 ₽</div>
-        <p class="case-card__label">сумма требований по делу</p>
-        <div class="case-card__row"><span>Кредиторы</span><b>ПАО «Сбербанк», ООО «Ренессанс Кредит»</b></div>
-        <div class="case-card__row"><span>Регион</span><b>г. Москва</b></div>
-        <div class="case-card__row"><span>Срок процедуры</span><b>19.11.25 — 21.07.26</b></div>
-      </div>
-      <div class="case-card reveal">
-        <div class="case-card__amount">623 101 ₽</div>
-        <p class="case-card__label">сумма требований по делу</p>
-        <div class="case-card__row"><span>Кредиторы</span><b>ФНС России, ООО «Ренессанс Кредит»</b></div>
-        <div class="case-card__row"><span>Регион</span><b>г. Москва</b></div>
-        <div class="case-card__row"><span>Срок процедуры</span><b>18.09.25 — 25.08.26</b></div>
-      </div>
-      <div class="case-card case-card--cta reveal">
-        <p>Хотите тоже разобраться со своими долгами?</p>
-        <a href="#contact" class="btn btn--outline">Бесплатная консультация</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section--alt" id="myths">
-  <div class="container">
-    <div class="section__head">
-      <div class="eyebrow">Разбор мифов</div>
-      <h2>Мифы о банкротстве, которые выгодны кредиторам</h2>
-    </div>
-    <div class="adv-grid">
-      <div class="adv reveal">
-        <h3>«После банкротства кредит больше не дадут»</h3>
-        <p>Неправда. Полного запрета нет. В течение 5 лет при оформлении кредита нужно сообщать о банкротстве, но решение принимает банк — многие клиенты позже снова получают кредиты и ипотеку.</p>
-      </div>
-      <div class="adv reveal">
-        <h3>«Заберут всё имущество»</h3>
-        <p>Тоже нет. Единственное жильё, личные вещи, предметы первой необходимости, материнский капитал и другое защищённое законом имущество не реализуются.</p>
-      </div>
-      <div class="adv reveal">
-        <h3>«После банкротства не возьмут на работу»</h3>
-        <p>Запретов на трудоустройство нет. Можно официально работать, быть ИП или самозанятым — ограничения касаются только отдельных руководящих должностей.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="faq">
-  <div class="container">
-    <div class="section__head">
-      <div class="eyebrow">Частые вопросы</div>
-      <h2>Вопросы, которые действительно волнуют</h2>
-    </div>
-    <div class="faq__list">
-      <details class="faq__item"><summary>Банкротство — моё право или обязанность?<span></span></summary><p>По 127-ФЗ каждый гражданин вправе инициировать банкротство, если не может исполнять обязательства перед кредиторами. Если долг превышает 500 000 ₽ и не гасится больше трёх месяцев — закон обязывает подать заявление о банкротстве.</p></details>
-      <details class="faq__item"><summary>Можно ли набрать кредитов и сразу обанкротиться?<span></span></summary><p>Нет. Суд проверяет, когда оформлялись кредиты, что сообщалось банкам и куда потрачены деньги. Заранее спланированный уход от долгов признаётся недобросовестным поведением, и такие долги могут не списать. Но если вы рассчитывали платить, а затем потеряли доход или столкнулись с обстоятельствами — это не считается недобросовестностью.</p></details>
-      <details class="faq__item"><summary>Я боюсь за единственную квартиру. Что с ней будет?<span></span></summary><p>Чтобы оценить риск, нужно знать, есть ли ипотека, другое жильё и какие сделки совершались. Защита единственного жилья имеет исключения, поэтому без анализа обстоятельств обещать его сохранение нельзя.</p></details>
-      <details class="faq__item"><summary>Мне уже звонят коллекторы. Это законно?<span></span></summary><p>Обсудим характер обращений и документы. Если есть признаки нарушения ваших прав — объясним порядок действий. Само обращение к юристу не прекращает взыскание автоматически.</p></details>
-      <details class="faq__item"><summary>Правда, что вы работаете без предоплаты?<span></span></summary><p>Да. Мы не берём деньги вперёд — оплата вносится до подачи документов в суд, доступна рассрочка до 12 месяцев. Точный порядок оплаты обсуждается на консультации после оценки вашей ситуации.</p></details>
-      <details class="faq__item"><summary>Нужно заранее собирать все документы?<span></span></summary><p>Для первого разговора достаточно описать ситуацию. Для точного анализа юрист скажет, какие документы понадобятся.</p></details>
-      <details class="faq__item"><summary>Какие последствия у банкротства?<span></span></summary><p>Возможна реализация не защищённого законом имущества, оспаривание ранее совершённых сделок, ограничения на управление юридическими лицами и запрет на повторное банкротство в течение пяти лет. Алиментные обязательства сохраняются и после завершения процедуры.</p></details>
-      <details class="faq__item"><summary>Можно ли обратиться в МФЦ самостоятельно?<span></span></summary><p>Да, если ситуация соответствует условиям внесудебной процедуры. Рассмотрение заявления в МФЦ бесплатно, платный посредник не обязателен — но многие обращаются за проверкой применимости упрощённой процедуры именно к юристу.</p></details>
-    </div>
-  </div>
-</section>
-
-<section class="section section--alt" id="contact">
-  <div class="container contact-wrap">
-    <div class="contact-info">
-      <div class="eyebrow">Контакты</div>
-      <h2>Расскажите, что сейчас беспокоит больше всего</h2>
-      <p>Долги перед банками или МФО от 500 000 ₽, просрочки, приставы? Оставьте номер, свяжемся и начнём с вашего вопроса. Работаем с Москвой и Московской областью, а также дистанционно по всей России.</p>
-
-      <div class="contact-card">
-        <div class="contact-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
-        <div><b>@rusarbitr</b><span>Telegram-канал — разбор дел и вопросов о банкротстве</span></div>
-      </div>
-      <div class="contact-card">
-        <div class="contact-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
-        <div><b>10:00–20:00, без выходных</b><span>Консультации дистанционно по всей России</span></div>
-      </div>
-      <div class="contact-card">
-        <div class="contact-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-        <div><b>Без предоплаты</b><span>Оплата — до подачи документов в суд, рассрочка до 12 месяцев</span></div>
-      </div>
-
-      <div class="social-row">
-        <a href="https://t.me/rusarbitr" target="_blank" rel="noopener">Telegram-канал</a>
-      </div>
-    </div>
-
-    <form class="form" id="leadForm">
+    <form id="leadForm" class="rise">
       <h3>Бесплатная консультация</h3>
-      <p>Оставьте номер — свяжемся с 10:00 до 20:00, без выходных.</p>
       <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-      <div class="field">
-        <label for="name">Как к вам обращаться (необязательно)</label>
-        <input type="text" id="name" name="name" placeholder="Иван">
-      </div>
-      <div class="field">
-        <label for="phone">Номер телефона</label>
-        <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
-      </div>
-      <div class="field-checkbox">
-        <input type="checkbox" id="consent" name="consent" required>
-        <label for="consent">Согласен(-на) на <a href="privacy.html" target="_blank">обработку персональных данных</a> для рассмотрения заявки и связи со мной</label>
-      </div>
-      <button type="submit" class="btn btn--gold btn--block">Получить бесплатную консультацию</button>
-      <small class="disclaimer">Первичная консультация бесплатна. Платные услуги оказываются по отдельному договору, без предоплаты. Политика обработки персональных данных — <a href="privacy.html" style="text-decoration:underline">по ссылке</a>.</small>
+      <div><label for="name">Как к вам обращаться (необязательно)</label><input type="text" id="name" name="name" placeholder="Иван" autocomplete="given-name"></div>
+      <div><label for="phone">Номер телефона</label><input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required autocomplete="tel"></div>
+      <div class="check"><input type="checkbox" id="consent" name="consent" required><label for="consent">Согласен(-на) на <a href="privacy.html" target="_blank">обработку персональных данных</a> для рассмотрения заявки и связи со мной</label></div>
+      <button type="submit" class="btn">Получить консультацию</button>
+      <small>Первичная консультация бесплатна. Платные услуги оказываются по отдельному договору, без предоплаты.</small>
     </form>
   </div>
 </section>
+</main>
 
-<footer class="footer">
-  <div class="container">
-    <div class="footer__top">
-      <div>
-        <a href="#" class="logo logo--footer">РусАрбитр<span class="logo__suffix">Центр защиты должников</span></a>
-        <p>Юридическое сопровождение банкротства физических лиц. Информация на сайте носит справочный характер и не является публичной офертой.</p>
-      </div>
-      <div class="footer__col">
-        <h4>Услуги</h4>
-        <ul>
-          <li><a href="#services">Банкротство через суд</a></li>
-          <li><a href="#services">Банкротство через МФЦ</a></li>
-          <li><a href="#services">Защита от коллекторов</a></li>
-          <li><a href="#services">Имущество и сделки</a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h4>Компания</h4>
-        <ul>
-          <li><a href="#cases">Наши дела</a></li>
-          <li><a href="#faq">Вопросы</a></li>
-          <li><a href="privacy.html">Политика конфиденциальности</a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h4>Связь</h4>
-        <ul>
-          <li><a href="https://t.me/rusarbitr" target="_blank" rel="noopener">@rusarbitr</a></li>
-          <li><a href="#contact">Оставить заявку</a></li>
-        </ul>
-      </div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="grid">
+      <h2>Начните с одного звонка</h2>
+      <ul>
+        <li><a href="#situations">Ситуации</a></li>
+        <li><a href="#cases">Наши дела</a></li>
+        <li><a href="#price">Стоимость</a></li>
+        <li><a href="#faq">Вопросы</a></li>
+        <li><a href="https://t.me/rusarbitr" target="_blank" rel="noopener">Telegram @rusarbitr</a></li>
+        <li><a href="privacy.html">Политика обработки персональных данных</a></li>
+      </ul>
     </div>
-    <div class="warning-banner" style="background:rgba(255,255,255,0.06);border-color:rgba(189,24,24,0.5);margin-top:0;margin-bottom:28px">
-      <div class="warning-banner__icon">!</div>
-      <p style="color:#fff">Банкротство влечет негативные последствия, в том числе ограничения на получение кредита и повторное банкротство в течение пяти лет. Предварительно обратитесь к своему кредитору и в МФЦ.</p>
+    <div class="legal">
+      <p>© <span id="year">2026</span> РусАрбитр. Иллюстрации: А. Куинджи, «Москва. Вид на Кремль из Замоскворечья», 1882, и гравюра 1857 года из Библиотеки Конгресса США, общественное достояние. Информация на сайте носит справочный характер и не является публичной офертой. Банкротство влечёт негативные последствия, в том числе ограничения на получение кредита и повторное банкротство в течение пяти лет.</p>
     </div>
-    <div class="footer__bottom">
-      <span>© <span id="year"></span> РусАрбитр</span>
-      <span>Реквизиты оператора персональных данных — см. Политику обработки персональных данных</span>
-    </div>
+    <span class="name" aria-hidden="true">РусАрбитр</span>
   </div>
 </footer>
 
-<div class="fab">
-  <a class="tg" href="https://t.me/rusarbitr" target="_blank" rel="noopener" aria-label="Telegram"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.2a1.7 1.7 0 00-1.8-.3L2.9 10.5c-1.1.4-1.1 1.9 0 2.3l4.4 1.4 1.7 5.3c.2.6 1 .8 1.4.3l2.4-2.6 4.6 3.4c.7.5 1.7.1 1.9-.7l3-14.8c.1-.4 0-.9-.4-1.2zM9.6 14.5l-1-3.3 8.6-5.9-7.6 9.2zm.9 3.1l-.1-2.4 1.4 1-1.3 1.4zm7.4-.4L14 14.7l4-8.8-.1 11.3z"/></svg></a>
-</div>
 
-<script src="script.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
