@@ -1,0 +1,73 @@
+/* Материалы: скрипты, аутрич, хаб. Опирается на tokens из site.css */
+body{background:var(--ground)}
+.doc-bar{position:sticky;top:0;z-index:20;background:var(--ground)}
+.doc-bar__inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px var(--pad);max-width:1440px;margin:0 auto;min-height:72px}
+.doc-bar__logo img{height:40px;width:auto}
+.doc-bar__back{gap:8px;font-weight:700;text-decoration:none;min-height:48px;display:inline-flex;align-items:center}
+.doc-bar__back:hover{color:var(--red)}
+.doc-bar__actions{display:flex;gap:10px;align-items:center}
+.btn--ghost{background:var(--field);color:var(--ink)}
+.btn--ghost:hover{background:#e3e5e9}
+.btn--primary{background:var(--red);color:#fff}
+.btn--lg{min-height:60px;padding:0 36px}
+.doc-bar .btn,.cta-final .btn{font-size:1rem;min-height:48px;padding:0 20px}
+.cta-final .btn{min-height:60px;padding:0 36px;background:#fff;color:var(--ink)}
+.cta-final .btn:hover{background:var(--field)}
+
+.container{max-width:1440px;margin:0 auto;padding:0 var(--pad)}
+.doc-hero{padding:clamp(40px,6vw,88px) 0 clamp(32px,4vw,56px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:var(--pad);row-gap:24px;align-items:start}
+.doc-hero h1{font-size:clamp(2rem,1rem + 3vw,3.75rem);grid-column:1}
+.doc-hero__lead{font-size:var(--lead);line-height:1.4;grid-column:2;grid-row:1}
+.doc-hero .toc{grid-column:1/-1}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.toc a{min-height:48px;display:inline-flex;align-items:center;padding:0 18px;background:var(--field);text-decoration:none;font-weight:700}
+.toc a:hover{background:var(--red);color:#fff}
+
+.doc-section{padding:clamp(56px,8vw,120px) 0 0}
+.doc-section h2{font-size:var(--head);max-width:14em;margin-bottom:20px}
+.doc-section__lead{color:var(--soft);max-width:44em;margin-bottom:36px;font-size:var(--lead);line-height:1.4}
+
+.card{background:var(--field);padding:clamp(22px,2.4vw,36px);margin-bottom:16px}
+.card__title{font:700 clamp(1.3rem,1.05rem + .8vw,1.75rem)/1.2 var(--serif);margin-bottom:12px}
+.card__note{color:var(--soft);margin-top:12px}
+.card p+p{margin-top:12px}
+.card__head{display:flex;align-items:baseline;gap:14px;margin-bottom:14px}
+.card__head .card__title{margin-bottom:0}
+.card__step{font:700 1.75rem/1 var(--serif);color:var(--red);flex:none}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid-2 .card,.grid-3 .card{margin-bottom:0}
+.tag{display:block;font-weight:700;color:var(--red);margin-bottom:8px}
+
+.say{background:#fbeaea;padding:16px 20px;margin:14px 0}
+.say__who{display:block;font-weight:700;color:var(--red-dark);margin-bottom:4px}
+.say--client{background:#fff}
+.say--client .say__who{color:var(--soft)}
+.say--stop{background:var(--ink);color:#fff}
+.say--stop .say__who{color:#f3b4b4}
+.card .say--client{background:#fff}
+.ul{margin:14px 0 0 1.2em}
+.ul li{margin-bottom:8px}
+.ul li::marker{color:var(--red)}
+.tip{background:var(--ink);color:#fff;padding:clamp(22px,3vw,40px);margin-top:24px;font-size:1.125rem}
+.tip strong{color:#fff}
+
+.cta-final{background:var(--red);color:#fff;padding:clamp(40px,6vw,88px) clamp(24px,4vw,56px);margin:clamp(56px,8vw,120px) 0}
+.cta-final h2{color:#fff;font-size:var(--head);margin-bottom:16px;max-width:12em}
+.cta-final p{max-width:36em;margin-bottom:28px}
+
+.hub{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--pad)}
+.hub>*{padding:28px 24px}
+.hub h2{font:700 clamp(1.4rem,1rem + 1.2vw,2rem)/1.15 var(--serif);letter-spacing:-.01em}
+.hub>div:nth-of-type(odd),.hub>h2:nth-of-type(odd){background:var(--field)}
+.hub p{max-width:38em}
+.hub a{display:inline-block;margin-top:14px;font-weight:700;color:var(--red);min-height:44px}
+
+@media(max-width:860px){
+ .doc-hero{display:block}.doc-hero h1{margin-bottom:20px}.doc-hero .toc{margin-top:24px}
+ .grid-2,.grid-3{grid-template-columns:1fr}
+ .doc-bar__logo img{height:34px}
+ .hub{display:block}.hub>h2{padding-bottom:4px}.hub>div{padding-top:0}
+}
+@media(max-width:560px){.doc-bar__actions .btn--ghost,.doc-bar__back{display:none}}
+@media print{.doc-bar,.toc{display:none!important}.say--stop,.tip,.cta-final{background:#fff;color:#000;border:2px solid #000}.card,.tip,.say{break-inside:avoid}}
