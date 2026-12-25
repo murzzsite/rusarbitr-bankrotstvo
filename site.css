@@ -138,6 +138,8 @@ input[type=text]:focus,input[type=tel]:focus{outline:3px solid var(--red);outlin
 .check input{flex:none;width:22px;height:22px;margin-top:2px;accent-color:var(--red)}
 .check label{margin:0}
 .check a{text-decoration:underline}
+.form-status:empty{display:none}
+.form-status{font-size:1rem;color:var(--ink)}
 form small{font-size:1rem;color:var(--soft)}
 @media(max-width:860px){.contact .grid{grid-template-columns:1fr}}
 
